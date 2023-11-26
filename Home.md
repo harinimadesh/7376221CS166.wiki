@@ -23,6 +23,8 @@ MEAN STACK FOR DYNAMIC WEB APP DEVELOPMENT
 
 6)To print Hello World with My Roll Number and Name in Expressjs
 
+![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/d881f27c-e7b1-48b8-9a28-5ebc4336e26a)
+
 ![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/46996e72-d14f-405b-80bb-53396672a0f1)
 
 
