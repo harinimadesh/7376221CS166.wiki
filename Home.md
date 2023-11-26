@@ -12,7 +12,14 @@ MEAN STACK FOR DYNAMIC WEB APP DEVELOPMENT
 
 ![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/c379abae-1607-46f6-ab35-ea921fcbedff)
 
+4)Create angular project using 'ng new project_name' and run the project using 'ng serve'
+
 ![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/2ef7f593-f7ff-4b87-a9ff-34f6c2e8e849)
+
+5)To Include my name in my project we go to src->app->app.component.html
+
+![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/1a358733-db29-4023-8ce0-bf83f47d603c)
+
 
 
 
