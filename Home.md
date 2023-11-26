@@ -1,0 +1,5 @@
+MEAN STACK FOR DYNAMIC WEB APP DEVELOPMENT
+
+1)Download and install node.js
+![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/55a00aea-5813-4859-b087-8440bb66d8c2)
+
