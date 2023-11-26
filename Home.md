@@ -16,9 +16,15 @@ MEAN STACK FOR DYNAMIC WEB APP DEVELOPMENT
 
 ![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/2ef7f593-f7ff-4b87-a9ff-34f6c2e8e849)
 
+
 5)To Include my name in my project we go to src->app->app.component.html
 
 ![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/1a358733-db29-4023-8ce0-bf83f47d603c)
+
+6)To print Hello World with My Roll Number and Name in Expressjs
+
+![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/46996e72-d14f-405b-80bb-53396672a0f1)
+
 
 
 
