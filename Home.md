@@ -8,3 +8,8 @@ MEAN STACK FOR DYNAMIC WEB APP DEVELOPMENT
 
 ![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/cac101e6-b0bb-4678-a7cf-6035fd029e7e)
 
+3)Install angular using 'npm install -g @angular/cli' and see the version using 'ng version' 
+
+![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/c379abae-1607-46f6-ab35-ea921fcbedff)
+
+
