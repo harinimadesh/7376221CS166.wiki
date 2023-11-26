@@ -1,8 +1,10 @@
 MEAN STACK FOR DYNAMIC WEB APP DEVELOPMENT
 
 1)Download and install node.js
+
 ![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/81f64cde-a235-4c85-8f27-c6ae69b42cf0)
 
 2)Printing Hello World with My Roll Number and Name
+
 ![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/cac101e6-b0bb-4678-a7cf-6035fd029e7e)
 
