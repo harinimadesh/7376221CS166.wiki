@@ -39,6 +39,11 @@ MEAN STACK FOR DYNAMIC WEB APP DEVELOPMENT
 
 ![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/b88f8f03-a62d-47c3-8f8d-82a50249a3dc)
 
+10)setup express server
+
+![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/427ebb09-1400-4143-8988-71ee18affe24)
+
+
 
 
 
