@@ -74,6 +74,11 @@ SAMPLE APP
 
 ![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/cec4ba8f-f889-4696-ace0-5f020be5d547)
 
+Installation of  POSTMAN
+
+![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/c66a66ec-f5a3-4867-b3b4-f9fa4b11cc53)
+
+
 
 
 
