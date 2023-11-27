@@ -88,6 +88,11 @@ SAMPLE APP
 
 ![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/12bf40a8-2990-48e9-b38a-bce2b65bd97b)
 
+2)check MongoDb collection:
+
+![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/ce6d8b74-af32-46b6-9d7f-ec79da2ecb0c)
+
+
 
 
 
