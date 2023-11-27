@@ -28,7 +28,13 @@ MEAN STACK FOR DYNAMIC WEB APP DEVELOPMENT
 ![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/46996e72-d14f-405b-80bb-53396672a0f1)
 
 7)Installation of MongoDB
+
 ![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/37080bf6-f253-489b-a732-f5fadf34d627)
+
+8)Create collection in MongoDB
+
+![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/ee01ac33-886f-4abd-8c58-298aad9aadb7)
+
 
 
 
