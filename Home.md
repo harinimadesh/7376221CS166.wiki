@@ -74,9 +74,21 @@ SAMPLE APP
 
 ![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/cec4ba8f-f889-4696-ace0-5f020be5d547)
 
-Installation of  POSTMAN
+![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/c53fd388-609d-494d-a06b-c7abae8f5a76)
+
+7)Installation of  POSTMAN
 
 ![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/c66a66ec-f5a3-4867-b3b4-f9fa4b11cc53)
+
+![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/2352d59c-d3d8-4fba-8ce7-a1ced6e9ab35)
+
+1)Test the APIs
+
+     Create a new Tutorial using POST /tutorials Api
+
+![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/12bf40a8-2990-48e9-b38a-bce2b65bd97b)
+
+
 
 
 
