@@ -70,6 +70,8 @@ SAMPLE APP
 
      Create a tutorial.routes.js inside app/routes folder
 
+6)Then connected to the Database:
+
 ![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/cec4ba8f-f889-4696-ace0-5f020be5d547)
 
 
