@@ -53,6 +53,17 @@ SAMPLE APP
 ![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/427ebb09-1400-4143-8988-71ee18affe24)
 
 2)Configure MongoDB database & Mongoose
+In the app folder, we create a separate config folder for configuration with db.config.js file
+3)Define Mongoose
+Now create app/models/index.js
+In models folder, create tutorial.model.js file
+4)Create the Controller
+Inside app/controllers folder, let’s create tutorial.controller.js  
+5)Define Routes
+Create a tutorial.routes.js inside app/routes folder
+
+![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/cec4ba8f-f889-4696-ace0-5f020be5d547)
+
 
 
 
