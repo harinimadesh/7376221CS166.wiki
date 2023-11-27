@@ -35,6 +35,9 @@ MEAN STACK FOR DYNAMIC WEB APP DEVELOPMENT
 
 ![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/ee01ac33-886f-4abd-8c58-298aad9aadb7)
 
+9)Data pushed in MongoDB
+
+![image](https://github.com/harinimadesh/7376221CS166/assets/150165128/b88f8f03-a62d-47c3-8f8d-82a50249a3dc)
 
 
 
